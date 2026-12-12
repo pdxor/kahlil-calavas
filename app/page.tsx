@@ -7,6 +7,8 @@ import FutureLab from './future-lab';
 import PersonalTimeline from './personal-timeline';
 import BoxboiStories from './boxboi-stories';
 import BoxboiJourney from './boxboi-journey';
+import FeaturedWork from './featured-work';
+import LatestFilms from './latest-films';
 import { tours } from './tours';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -17,7 +19,7 @@ export default function Home() {
       <a className="skip-link" href="#main">Skip to content</a>
       <header className="site-header wrap">
         <a className="wordmark" href="#main" aria-label="Kahlil Calavas, home">KAHLIL CALAVAS</a>
-        <nav aria-label="Main navigation"><a href="#future-lens">Future Lens</a><a href="#future-lab">Future Lab</a><a href="#about">About</a><Link href="/resume">Résumé</Link><a href="#contact">Connect ↗</a></nav>
+        <nav aria-label="Main navigation"><a href="#future-lens">Future Lens</a><a href="#work">Digital twins</a><a href="#future-lab">Future Lab</a><a href="#about">About</a><Link href="/resume">Résumé</Link><a href="#contact">Connect ↗</a></nav>
       </header>
       <main id="main">
         <section className="hero wrap" aria-labelledby="intro">
@@ -41,7 +43,11 @@ export default function Home() {
         <PersonalTimeline />
         <FutureLens />
         <FuturistNetwork />
-        <section id="work" className="work-section" aria-labelledby="work-title">
+        <div id="work">
+          <FeaturedWork />
+          <LatestFilms />
+        </div>
+        <section className="work-section" aria-labelledby="work-title">
           <div className="section wrap work-heading"><div><p className="eyebrow">Digital twins / Future Lens</p><h2 id="work-title">Places you<br />can step into.</h2></div><div><p className="section-intro">{tours.length} worlds to explore, from working farms and quiet retreats to city streets and imagined futures. Take your time. Have a look around.</p><a href="#tour-directory-title" className="text-link">Browse every digital twin <span aria-hidden="true">↓</span></a></div></div>
           <TourSlider />
           <TourDirectory />
