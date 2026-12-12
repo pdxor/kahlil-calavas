@@ -1,0 +1,146 @@
+.hero {
+  --anchor: 59% 50%;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: end;
+  min-height: 100vh;
+  min-height: 100svh;
+  color: #fff;
+  background: #1b2620;
+  border-bottom: 1px solid #ffffff24;
+}
+.hero[data-project="albergo-allegria"] {
+  --anchor: 59% 44%;
+  background: #2b241f;
+}
+.background, .scrim { position: absolute; inset: 0; z-index: -1; }
+.background { object-fit: cover; object-position: var(--anchor); }
+.scrim {
+  background:
+    linear-gradient(0deg, #080a09f5, #080a0999 29%, #080a0908 77%),
+    linear-gradient(90deg, #0b100b6b 0%, #0b100b14 58%, transparent 100%);
+}
+.heroInner {
+  width: min(1440px, calc(100% - 112px));
+  margin-inline: auto;
+  padding-block: clamp(5.5rem, 19vh, 15rem) 2rem;
+}
+.heroCopy { max-width: 62rem; }
+.kicker {
+  display: flex;
+  gap: .85rem;
+  align-items: center;
+  color: #f4e5cd;
+  font-size: clamp(.68rem, .85vw, .8rem);
+  line-height: 1.5;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  margin-bottom: 1.2rem;
+}
+.kicker span { border-right: 1px solid #cbae7d; color: #f0cb8b; padding-right: .85rem; }
+.hero h2 {
+  font-size: clamp(3.2rem, 8.7vw, 9rem);
+  font-weight: 900;
+  line-height: .91;
+  letter-spacing: -.065em;
+  text-wrap: balance;
+  text-shadow: 0 3px 34px #080a09b0;
+}
+.headline { margin-top: clamp(.85rem, 2vw, 1.8rem); font-weight: 700; font-size: clamp(1.25rem, 2vw, 2rem); }
+.description {
+  max-width: 33rem;
+  margin-top: .75rem;
+  font-size: clamp(.95rem, 1.2vw, 1.13rem);
+  line-height: 1.6;
+  color: #f4eee6;
+  text-shadow: 0 1px 12px #000;
+}
+.primaryLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(1rem, 3vw, 2rem);
+  min-height: 48px;
+  margin-top: 1.4rem;
+  padding: .72rem 1.05rem;
+  border: 1px solid #f1e3c8;
+  background: #f1e3c8;
+  color: #151812;
+  font-weight: 800;
+  transition: background .18s linear, color .18s linear;
+}
+.primaryLink:hover { background: #131913; color: #fff; }
+.credit { margin-top: 1.75rem; color: #d6d3c9; font-size: .69rem; letter-spacing: .04em; }
+
+.films { padding-top: clamp(4.5rem, 9vw, 8rem); }
+.filmHeading {
+  display: grid; grid-template-columns: 1.15fr 1fr;
+  gap: 1rem 4rem; align-items: end; margin-bottom: 2.6rem;
+}
+.filmHeading :global(.section-intro) { margin: 0; }
+.filmGrid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 1.25rem; }
+.filmCard { grid-column: span 3; border: 1px solid #34332e; min-width: 0; background: #121210; }
+.filmCard:nth-child(-n+3) { grid-column: span 4; }
+.filmCard[data-featured] { border-color: #9f8050; }
+.playCover {
+  display: block;
+  position: relative;
+  width: 100%;
+  background: #1a211d;
+  border: 0;
+  cursor: pointer;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  transition: filter .2s;
+}
+.playCover img { object-fit: cover; }
+.playCover:hover { filter: brightness(1.14); }
+.playCover:focus-visible { outline-offset: -4px; }
+.play {
+  position: absolute;
+  bottom: 12px; left: 12px;
+  width: 42px; height: 42px;
+  display: grid; place-items: center;
+  border-radius: 50%; border: 1px solid #fff;
+  background: #000b; color: #fff; padding-left: 2px;
+}
+.filmCopy { padding: 1rem 1.1rem 1.25rem; }
+.filmLabel { font-size: .68rem; font-weight: 750; letter-spacing: .105em; text-transform: uppercase; color: #d5b882; }
+.filmCopy h3 { font-size: 1.15rem; line-height: 1.25; margin: .4rem 0; font-weight: 750; }
+.filmCopy p:not(.filmLabel) { font-size: .88rem; line-height: 1.45; color: #c1c0ba; }
+.filmCopy a { display: inline-block; margin-top: .75rem; padding-block: .4rem; color: #e7d8be; font-size: .8rem; text-decoration: underline; text-underline-offset: .18em; }
+.shortSeries { border-block: 1px solid #333; margin-top: 1.5rem; padding: .85rem .1rem; }
+.shortSeries summary { cursor: pointer; font-weight: 750; padding: .45rem 0; }
+.shortSeries summary span { font-weight: 400; color: #aaa; margin-inline-start: .8rem; font-size: .83rem; }
+.shortSeries ul { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .9rem 1.25rem; padding: .75rem 0 .65rem 1.3rem; list-style: disc; }
+.shortSeries a { color: #f2e2c7; }
+.shortSeries a:hover { text-decoration: underline; }
+
+.playerDialog { position: fixed; inset: 0; margin: auto; background: #111; color: #fff; border: 1px solid #777; padding: 1rem; width: min(56rem, calc(100% - 1.5rem)); max-height: calc(100dvh - 1.5rem); overflow: auto; }
+.playerDialog::backdrop { background: #000d; }
+.playerTop { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-bottom: .75rem; }
+.playerTop h3 { font-size: clamp(1rem, 2vw, 1.35rem); font-weight: 750; }
+.playerTop button { border: 1px solid #888; background: #222; color: #fff; padding: .55rem .75rem; cursor: pointer; min-height: 44px; }
+.player { width: 100%; aspect-ratio: 16 / 9; max-height: 72dvh; background: #000; display: block; border: 0; }
+.player[data-short] { aspect-ratio: 9 / 16; width: min(100%, 21rem, 40dvh); margin-inline: auto; }
+
+@media (max-width: 900px) {
+  .heroInner { width: calc(100% - 56px); }
+  .filmGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .filmCard, .filmCard:nth-child(-n+3) { grid-column: span 1; }
+  .filmCard[data-featured] { grid-column: span 2; }
+}
+@media (max-width: 640px) {
+  .hero { --anchor: 62% 42%; }
+  .hero[data-project="albergo-allegria"] { --anchor: 57% 32%; }
+  .heroInner { width: calc(100% - 40px); padding-top: max(9rem, 27svh); }
+  .hero h2 { font-size: clamp(3rem, 12.5vw, 5rem); text-wrap: initial; }
+  .scrim { background: linear-gradient(0deg, #080a09f9 0%, #080a09be 37%, #080a0959 62%, transparent 92%); }
+  .headline { margin-top: .75rem; }
+  .filmHeading, .filmGrid, .shortSeries ul { grid-template-columns: minmax(0, 1fr); }
+  .filmCard[data-featured] { grid-column: span 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .primaryLink, .playCover { transition: none; }
+}
