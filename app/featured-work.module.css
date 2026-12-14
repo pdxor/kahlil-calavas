@@ -79,9 +79,8 @@
   gap: 1rem 4rem; align-items: end; margin-bottom: 2.6rem;
 }
 .filmHeading :global(.section-intro) { margin: 0; }
-.filmGrid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 1.25rem; }
-.filmCard { grid-column: span 3; border: 1px solid #34332e; min-width: 0; background: #121210; }
-.filmCard:nth-child(-n+3) { grid-column: span 4; }
+.filmGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+.filmCard { border: 1px solid #34332e; min-width: 0; background: #121210; }
 .filmCard[data-featured] { border-color: #9f8050; }
 .playCover {
   display: block;
@@ -128,7 +127,6 @@
 @media (max-width: 900px) {
   .heroInner { width: calc(100% - 56px); }
   .filmGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .filmCard, .filmCard:nth-child(-n+3) { grid-column: span 1; }
   .filmCard[data-featured] { grid-column: span 2; }
 }
 @media (max-width: 640px) {

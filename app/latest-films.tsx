@@ -4,9 +4,25 @@ import Image from "next/image";
 import { useRef, useState } from "react";
 import styles from "./featured-work.module.css";
 
-type Clip = { id: string; title: string; label: string; description: string; short?: true };
+type Clip = { id: string; title: string; label: string; description: string; short?: true; slug?: string };
 
 const films: Clip[] = [
+  {
+    id: "RN6gFap6oZw",
+    slug: "osborn-swimming-hole",
+    title: "Back at the Batavia Kill | Osborn Swimming Hole",
+    label: "Field film / Windham · 2:30",
+    description: "Back at the creek with an old postcard and a new 3D scan, looking for traces of the Osborn swimming hole.",
+    short: true,
+  },
+  {
+    id: "lST7eJMKRVM",
+    slug: "lighthouse-moment",
+    title: "Lighthouse Moment | Athens Victorian Stroll",
+    label: "Field film / Hudson River · 1:44",
+    description: "A moment across the Hudson, then music, period dress, and a horse-drawn carriage at the Athens Victorian Stroll.",
+    short: true,
+  },
   {
     id: "Kr4incQkIZU",
     title: "Windham 3D Takes Shape",
@@ -97,9 +113,9 @@ export default function LatestFilms() {
       </div>
       <div className={styles.filmGrid}>
         {films.map((clip, i) => (
-          <article className={styles.filmCard} key={clip.id} data-featured={i === 0 || undefined}>
+          <article id={clip.slug} className={styles.filmCard} key={clip.id} data-featured={i === 0 || undefined}>
             <button type="button" className={styles.playCover} onClick={(event) => open(clip, event.currentTarget)} aria-label={"Play " + clip.title}>
-              <Image src={"/featured/film-" + clip.id + ".webp"} alt="" fill sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 31vw" loading="lazy" unoptimized />
+              <Image src={"/featured/film-" + (clip.slug ?? clip.id) + ".webp"} alt="" fill sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 31vw" loading="lazy" unoptimized />
               <span className={styles.play} aria-hidden="true">▶</span>
             </button>
             <div className={styles.filmCopy}>
