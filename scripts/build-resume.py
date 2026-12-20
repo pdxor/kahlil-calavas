@@ -68,14 +68,14 @@ c.linkURL(D['website'],(34,H-y-22,250,H-y-8),relative=0)
 label(c,'01 / Between worlds',34,420)
 para(c,D['summary'],34,436,544,10.5,HexColor('#dedede'))
 label(c,'02 / Current work',34,525)
-text(c,'TerraLux / The Futurist Network',34,548,17,font='ManropeBold')
-c.linkURL('https://thefuturist.network',(34,H-554,365,H-530),relative=0)
+text(c,'TerraLux',34,548,17,font='ManropeBold')
+c.linkURL('https://terra-lux.org/',(34,H-554,365,H-530),relative=0)
 text(c,'Chief Technology Officer  /  Aug 2022 - Present',34,568,9,HexColor('#bbbbbb'))
 para(c,'Build React, TypeScript, and Supabase platforms; develop Unity-based iOS AR; create digital twins and architectural visualizations. Connect technical delivery with public demonstrations, fundraising presentations, and day-to-day technology operations.',34,580,544,10)
 label(c,'03 / Selected projects',34,661)
 for x,title,body,url in [
     (34,'FUTURE LENS.','Scan. Remix. Publish.\nDigital twins, tours, and AR.','https://futurelens.cloud'),
-    (222,'FUTURE LAB.','Gather. Innovate. Build.\nPeople, place, and technology.','https://thefuturist.network/futurelab'),
+    (222,'FUTURE LAB.','Gather. Innovate. Build.\nPeople, place, and technology.','https://kahlilcalavas.dev/#future-lab'),
     (410,'TREE XR / BOXBOI.','Wearable AR, storytelling,\nand imagined worlds.','https://github.com/pdxor/TreeXR')]:
     text(c,title,x,686,11,font='ManropeBold');para(c,body.replace('\n',' '),x,696,166,9,HexColor('#bbbbbb'))
     if x == 410:

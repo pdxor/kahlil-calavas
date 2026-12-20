@@ -7,10 +7,10 @@ PROFESSIONAL SUMMARY
 Creative technologist and CTO at TerraLux working across web platforms, digital twins, augmented reality, and immersive storytelling. Combines React, TypeScript, and Unity development with on-site capture, interface design, and a decade of professional web development. Builds tools and experiences that connect people, places, and ideas.
 
 PROFESSIONAL EXPERIENCE
-TerraLux / The Futurist Network | Chief Technology Officer
+TerraLux | Chief Technology Officer
 Aug 2022 - Present
-- Develop and maintain The Futurist Network with React, TypeScript, and Supabase: a digital twin, project management, and social platform for designing, building, and funding businesses.
-- Develop a Unity-based iOS platform for world-scale augmented reality, connected to the Futurist Toolkit and location datasets.
+- Develop and maintain a digital twin, project management, and social platform using React, TypeScript, and Supabase for designing, building, and funding businesses.
+- Develop a Unity-based iOS platform for world-scale augmented reality, connected to spatial authoring tools and location datasets.
 - Create architectural visualizations, digital twins, and 3D captures; demonstrate spatial systems through mixed reality map tables and public showcases.
 - Support technology operations, fundraising presentations, and investment outreach.
 
@@ -43,7 +43,7 @@ SELECTED PROJECTS
 Future Lens | https://futurelens.cloud
 Digital twins, 360-degree tours, and location-based AR that connect capture, spatial editing, and real-world experiences. Portfolio includes IX Art Park, Big Hollow Greene, and Alan Day Community Garden.
 
-Future Lab | https://thefuturist.network/futurelab
+Future Lab | https://kahlilcalavas.dev/#future-lab
 A setting for builders, artists, and technologists to share ideas, demonstrate immersive tools, and develop projects through gatherings and working sessions.
 
 Tree XR & Boxboi | https://github.com/pdxor/TreeXR
